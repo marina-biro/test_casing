@@ -1,0 +1,16 @@
+{
+  "name": "qa-test-tool-mcp",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "MCP server za TC / Test Case Tool - Claude cita, menja i importuje test caseove u Supabase bazu",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node server.js --check"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@supabase/supabase-js": "^2.120.0",
+    "zod": "^3.25.76"
+  }
+}
